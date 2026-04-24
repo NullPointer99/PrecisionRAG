@@ -1,0 +1,11 @@
+fastapi>=0.111.0
+uvicorn>=0.29.0
+pydantic>=2.7.0
+pydantic-settings>=2.2.1
+python-multipart>=0.0.9
+qdrant-client>=1.9.0
+fastembed>=0.2.7
+PyMuPDF>=1.24.4
+sentence-transformers>=2.7.0
+google-generativeai>=0.5.2
+python-dotenv>=1.0.1
